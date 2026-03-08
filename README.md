@@ -1,7 +1,8 @@
 # 🏦 Bank Executive RAG Assistant
 
 > **Individual Assignment 1** — Architecting and Deploying LLMs  
-> **Job Selected:** Bank Executive · **Task:** Answer customers' account-related questions  
+> **Job Selected:** Bank Executive ·
+> **Task:** Answer customers' account-related questions  
 > **Student:** Rushikesh Sonwane
 
 A Retrieval-Augmented Generation (RAG) system that helps junior bank executives answer customer queries by retrieving insights from a curated knowledge base of 50 expert conversation transcripts.
@@ -118,3 +119,4 @@ pytest tests/ -v
 | Evaluation subjectivity | Integrate RAGAS framework for automated scoring |
 
 > For a detailed analysis of all limitations and the full solution design, see the **[Assignment Report](./Assignment_1_Report.md)**.
+
