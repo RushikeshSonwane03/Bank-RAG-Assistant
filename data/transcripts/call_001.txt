@@ -1,0 +1,24 @@
+TRANSCRIPT_ID: call_001
+DATE: 2023-09-19
+CATEGORY: Home Loan
+CUSTOMER_PROFILE: Student, age 38, Bangalore
+RESOLUTION: Resolved
+---
+Customer: I'm looking to buy a 2BHK flat. What is the current interest rate?
+
+Executive: Our current home loan interest rates start at 8.5% per annum for salaried individuals. The tenure can go up to 30 years.
+
+Customer: What documents will I need to submit?
+
+Executive: You'll need your last 3 months' salary slips, Form 16 for the last 2 years, 6 months' bank statements, PAN card, Aadhaar card, and property documents.
+
+Customer: Is there any processing fee?
+
+Executive: Yes, there's a processing fee of 0.5% of the loan amount, which is non-refundable after the application is submitted.
+
+Customer: Can my spouse be a co-applicant?
+
+Executive: Absolutely. Adding a co-applicant can even increase your eligibility by considering both incomes.
+
+---
+EXECUTIVE_NOTES: Addressed customer query regarding Home Loan. Resolution status is Resolved. Advised them on standard bank procedures and documented the call for future reference.

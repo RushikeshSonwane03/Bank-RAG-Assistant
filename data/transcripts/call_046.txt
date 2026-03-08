@@ -1,0 +1,24 @@
+TRANSCRIPT_ID: call_046
+DATE: 2023-04-24
+CATEGORY: Internet Banking / ATM
+CUSTOMER_PROFILE: Engineer, age 45, Kolkata
+RESOLUTION: Resolved
+---
+Customer: I forgot my internet banking password and my account is locked.
+
+Executive: You can reset your password online using the 'Forgot Password' link, provided you have your active debit card and its ATM PIN.
+
+Customer: I don't have my debit card with me right now. Can I visit a branch?
+
+Executive: Yes, you can visit the nearest branch with your ID proof and they will issue a physical PIN mailer, which will be delivered to your registered address in 7 days.
+
+Customer: An ATM deducted money but didn't dispense cash. What should I do?
+
+Executive: I apologize for the inconvenience. As per RBI guidelines, the money will automatically reverse to your account within 5 working days.
+
+Customer: What if it doesn't reverse in 5 days?
+
+Executive: Please raise a formal complaint via our mobile app under 'Card Services' or right now on this call, and we will initiate a chargeback which takes up to 7 more days.
+
+---
+EXECUTIVE_NOTES: Addressed customer query regarding Internet Banking / ATM. Resolution status is Resolved. Advised them on standard bank procedures and documented the call for future reference.

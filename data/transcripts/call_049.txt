@@ -1,0 +1,24 @@
+TRANSCRIPT_ID: call_049
+DATE: 2024-02-05
+CATEGORY: NRI & Remittance
+CUSTOMER_PROFILE: Student, age 46, Mumbai
+RESOLUTION: Pending
+---
+Customer: I just moved to Dubai. How can I convert my savings account to NRO?
+
+Executive: You need to submit the account conversion form along with your visa copy, employment letter, passport copies, and foreign address proof.
+
+Customer: What is the exact difference between NRE and NRO accounts?
+
+Executive: NRE is for parking your foreign earnings with full repatriability and tax-free interest in India. NRO is for income earned in India like rent, and the interest is fully taxable.
+
+Customer: Can I transfer money from my NRO to my NRE account?
+
+Executive: Transfers from NRO to NRE require a CA certificate (Form 15CB) and a self-declaration (Form 15CA) to ensure taxes have been paid on the Indian funds before repatriation.
+
+Customer: How long does an inward SWIFT remittance take to reflect in my NRE account?
+
+Executive: Usually, SWIFT transfers take 2 to 4 working days to reflect in your account depending on the correspondent banks involved in routing the funds.
+
+---
+EXECUTIVE_NOTES: Addressed customer query regarding NRI & Remittance. Resolution status is Pending. Advised them on standard bank procedures and documented the call for future reference.

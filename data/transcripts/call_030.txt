@@ -1,0 +1,24 @@
+TRANSCRIPT_ID: call_030
+DATE: 2023-02-09
+CATEGORY: Credit Card
+CUSTOMER_PROFILE: Existing customer, age 65, Lucknow
+RESOLUTION: Pending
+---
+Customer: I want to apply for a travel credit card.
+
+Executive: We have the MilesPlus card which offers great rewards on flight bookings, 4 lounge access per quarter, and zero forex fee options.
+
+Customer: What is the annual fee for this card?
+
+Executive: The annual fee is Rs. 2,999 plus GST, but it is entirely waived if your annual spend exceeds Rs. 3 Lakhs in the previous year.
+
+Customer: Does it have international markup fees?
+
+Executive: The foreign currency markup is 2% on this card, which is significantly lower than our standard 3.5% markup.
+
+Customer: How do I redeem my reward points?
+
+Executive: Points can be redeemed via our mobile app catalog for flights, hotel stays, brand vouchers, or even as statement credit (cashback).
+
+---
+EXECUTIVE_NOTES: Addressed customer query regarding Credit Card. Resolution status is Pending. Advised them on standard bank procedures and documented the call for future reference.

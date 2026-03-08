@@ -1,0 +1,24 @@
+TRANSCRIPT_ID: call_038
+DATE: 2023-04-07
+CATEGORY: Fixed Deposit / RD
+CUSTOMER_PROFILE: Self-employed businessman, age 40, Mumbai
+RESOLUTION: Resolved
+---
+Customer: What is the interest rate for a 1-year FD?
+
+Executive: For a 1-year tenure, the rate is 7.10% per annum for general citizens and 7.60% for senior citizens.
+
+Customer: Can I break the FD if I need money urgently?
+
+Executive: Yes, premature withdrawal is allowed, but the interest rate applicable will be reduced by 1% as a penalty from the rate applicable for the holding period.
+
+Customer: Is the interest taxable?
+
+Executive: Yes, TDS is deducted at 10% if the annual interest exceeds Rs. 40,000 (Rs. 50,000 for seniors). You can submit Form 15G/15H to prevent this if your total income is below the taxable limit.
+
+Customer: Can I open a Recurring Deposit for my child?
+
+Executive: Yes, you can open a minor RD account under your legal guardianship. The standard interest rates for the respective tenures will apply.
+
+---
+EXECUTIVE_NOTES: Addressed customer query regarding Fixed Deposit / RD. Resolution status is Resolved. Advised them on standard bank procedures and documented the call for future reference.

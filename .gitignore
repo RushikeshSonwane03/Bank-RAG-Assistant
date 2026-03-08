@@ -1,0 +1,44 @@
+# ── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+
+# ── Virtual Environment ────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── IDE / Editor ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ── OS Files ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── FAISS Vector Store (regenerable via src/ingest.py) ──────────
+# vectorstore/
+
+# ── Pytest Cache ────────────────────────────────────────────────
+.pytest_cache/
+
+# ── Streamlit ───────────────────────────────────────────────────
+.streamlit/
+
+# ── Misc ────────────────────────────────────────────────────────
+*.log
+.env
+.env.local

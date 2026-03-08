@@ -1,0 +1,24 @@
+TRANSCRIPT_ID: call_039
+DATE: 2023-07-31
+CATEGORY: KYC & Document Issues
+CUSTOMER_PROFILE: Existing customer, age 64, Jaipur
+RESOLUTION: Resolved
+---
+Customer: My account is frozen for KYC pending. What should I do?
+
+Executive: You need to submit your latest Aadhaar and PAN card copies to your home branch to update your Re-KYC records.
+
+Customer: Can I do video KYC instead of visiting the branch?
+
+Executive: Yes, if you have your original physical PAN card handy and good internet, you can Complete Video KYC via the link sent to your registered email.
+
+Customer: How long does it take to unfreeze the account after KYC submission?
+
+Executive: Once the documents are verified, the account will be un-frozen within 24 to 48 working hours depending on system sync.
+
+Customer: I recently changed my address. Do I need to submit new KYC?
+
+Executive: Yes, please submit a utility bill, passport, or updated Aadhaar card as proof of your new address along with the filled address change request form.
+
+---
+EXECUTIVE_NOTES: Addressed customer query regarding KYC & Document Issues. Resolution status is Resolved. Advised them on standard bank procedures and documented the call for future reference.

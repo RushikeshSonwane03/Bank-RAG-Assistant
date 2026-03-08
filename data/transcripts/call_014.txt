@@ -1,0 +1,24 @@
+TRANSCRIPT_ID: call_014
+DATE: 2023-01-19
+CATEGORY: Personal Loan
+CUSTOMER_PROFILE: Freelancer, age 43, Pune
+RESOLUTION: Resolved
+---
+Customer: I need a personal loan for a medical emergency. How fast can I get it?
+
+Executive: For pre-approved customers, the loan can be disbursed within 4 hours. Otherwise, it takes 24-48 hours.
+
+Customer: What is the maximum amount I can apply for?
+
+Executive: Based on your income and credit score, you can apply for up to 25 Lakhs without collateral.
+
+Customer: Can I prepay the loan after a year?
+
+Executive: Yes, you can prepay the loan after paying 12 EMIs, but there will be a 3% foreclosure charge on the principal outstanding.
+
+Customer: Do I need to submit physical documents?
+
+Executive: No, the entire process can be completed digitally via our net banking portal using your Aadhaar XML for E-KYC.
+
+---
+EXECUTIVE_NOTES: Addressed customer query regarding Personal Loan. Resolution status is Resolved. Advised them on standard bank procedures and documented the call for future reference.

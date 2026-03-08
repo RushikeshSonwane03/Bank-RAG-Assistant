@@ -1,0 +1,24 @@
+TRANSCRIPT_ID: call_024
+DATE: 2023-09-22
+CATEGORY: Savings & Current Account
+CUSTOMER_PROFILE: Retired senior citizen, age 57, Chennai
+RESOLUTION: Pending
+---
+Customer: What is the minimum balance for a regular savings account?
+
+Executive: The minimum average monthly balance requirement is Rs. 10,000 for urban branches and Rs. 5,000 for semi-urban.
+
+Customer: Are there charges if I don't maintain it?
+
+Executive: Yes, a penalty of Rs. 500 plus GST is levied per month for non-maintenance of the minimum balance.
+
+Customer: How can I open a current account for my new business?
+
+Executive: You'll need your business registration proof, GST certificate, board resolution if it's a company, and personal KYC of authorized signatories.
+
+Customer: Can I get a chequebook immediately?
+
+Executive: We can issue an instant welcome kit with a non-personalized chequebook at the branch. A personalized one will be mailed in 5 working days.
+
+---
+EXECUTIVE_NOTES: Addressed customer query regarding Savings & Current Account. Resolution status is Pending. Advised them on standard bank procedures and documented the call for future reference.
